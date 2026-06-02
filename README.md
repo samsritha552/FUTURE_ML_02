@@ -93,25 +93,6 @@ Confusion Matrix:
 visuals/confusion_matrix.png
 
 
-## Project Structure
-
-support-ticket-classification/
-
-├── datasets/
-
-│ └── all_tickets_processed_improved_v3.csv
-
-├── visuals/
-
-│ └── confusion_matrix.png
-
-├── ticket_classifier.py
-
-├── requirements.txt
-
-└── README.md
-
-
 
 ## Business Impact
 
@@ -127,4 +108,6 @@ This solution can help organizations:
 
 ## Author
 
+samsritha
+B.Tech | Machine Learning Intern.
 Created as part of the Future Interns Machine Learning Internship Program.
